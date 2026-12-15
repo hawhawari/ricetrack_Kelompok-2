@@ -1,0 +1,20 @@
+{
+    "name": "ricetrack-aplikasi",
+    "version": "1.0.0",
+    "description": "Aplikasi web RiceTrack yang memanggil chaincode lewat Fabric Gateway",
+    "main": "server.js",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "start": "node server.js",
+        "tiruan": "node server.js --tiruan"
+    },
+    "license": "Apache-2.0",
+    "dependencies": {
+        "@grpc/grpc-js": "^1.14.0",
+        "@hyperledger/fabric-gateway": "^1.13.0",
+        "express": "^4.22.3",
+        "qrcode": "^1.5.4"
+    }
+}

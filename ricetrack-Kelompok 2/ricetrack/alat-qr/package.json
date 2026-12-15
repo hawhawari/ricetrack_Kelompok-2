@@ -1,0 +1,10 @@
+{
+    "name": "ricetrack-alat-qr",
+    "version": "1.0.0",
+    "description": "Pembuat QR Code berisi ID batch RiceTrack",
+    "main": "buat-qr.js",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "qrcode": "^1.5.4"
+    }
+}
